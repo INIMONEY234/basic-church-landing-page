@@ -5,6 +5,8 @@ body {
     background-color: rgb(236, 234, 234);
 }
 
+
+
 #UpPart {
     color: #000000;
     background-color: #ffffff;
@@ -15,10 +17,16 @@ body {
 
 #UpPartLeft {
     padding-left: 30px;
+    display: flex;
+    align-items: center;
 }
 
 #UpPartRight { 
     margin-right: 80px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-around;
 }
 
 #UpPartRight a { 
@@ -26,7 +34,6 @@ body {
     text-decoration: none;
     font-weight: bold;
     color: #000000;
-
 }
 
 #UpPartRight a:hover { 
@@ -95,10 +102,11 @@ body {
     color: #ffffff;
     text-align: center; 
     width: 80%; 
+    margin: auto;
 } 
 
 .hero-content h1, .hero-content p {
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
 }
 
 #thirdPart {
