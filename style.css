@@ -175,3 +175,95 @@ body {
     background-color: #2980b9; 
     cursor: pointer;
 }
+
+
+@media screen and (max-width: 768px) {
+
+    #UpPart {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px 0;
+        width: 100%;
+        display: flex;
+    }
+
+    #UpPartLeft {
+        padding-left: 0;
+        padding-bottom: 10px;
+        display: flex;
+    }
+
+    #UpPartRight {
+        margin-right: 0;
+        gap: 0;
+        justify-content: center;
+        width: 100%;
+        display: inline-block;
+    }
+
+    #UpPartRight a {
+        padding: 10px 15px;
+        font-size: 0.9em;
+    }
+
+    #UpPartRight a:hover {
+        padding: 10px 15px;
+    }
+
+    #secondPart img {
+        height: 350px;
+    } 
+
+    .service-card h3 { 
+    padding: 15px 10px 5px 0;
+    font-size: 1.1em;
+    }
+
+    .service-card p {
+    padding: 0 20px 15px;
+    font-size: 0.7em;
+    line-height: 1.1;
+    }
+
+    #secondPart button { 
+    padding: 6px;
+    }
+
+    .hero-content {
+        top: 65%;
+        width: 90%;
+    }
+
+    .hero-content h1 {
+        font-size: 1.6em;
+    }
+
+    .hero-content p {
+        font-size: 0.7em;
+    }
+
+    #thirdPart {
+        padding: 20px;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .service-card {
+        max-width: none;
+    }
+
+    .service-card button {
+    padding: 5px 10px;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+    #UpPartRight a {
+        padding: 8px 10px;
+    }
+
+    #secondPart img {
+        height: 250px;
+    }
+}
